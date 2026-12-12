@@ -5,20 +5,20 @@
 class Aegis < Formula
   desc ""
   homepage "https://github.com/lucasloureiror/AegisPass"
-  version "2.1.0"
+  version "3.0.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/lucasloureiror/AegisPass/releases/download/v2.1.0/AegisPass_Darwin_x86_64.tar.gz"
-      sha256 "b4015a0faa4d28abeb8209db3b593f2e15c305f1eda16a2ed0ef271ba79aca77"
+      url "https://github.com/lucasloureiror/AegisPass/releases/download/v3.0.0/AegisPass_Darwin_x86_64.tar.gz"
+      sha256 "3ee3345d21112646afe85f5bd9a968f354bc24491feaebd68ee231f23d85dc82"
 
       def install
         bin.install "aegis"
       end
     end
     on_arm do
-      url "https://github.com/lucasloureiror/AegisPass/releases/download/v2.1.0/AegisPass_Darwin_arm64.tar.gz"
-      sha256 "666350b5d476a4144fac280d8c9341acd9c077d6441378b8bec4902cf3e74db4"
+      url "https://github.com/lucasloureiror/AegisPass/releases/download/v3.0.0/AegisPass_Darwin_arm64.tar.gz"
+      sha256 "1ab39df9bdce87f787387a15a3369823c8b84eb517f1932c277c70754fbc2679"
 
       def install
         bin.install "aegis"
@@ -29,8 +29,8 @@ class Aegis < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/lucasloureiror/AegisPass/releases/download/v2.1.0/AegisPass_Linux_x86_64.tar.gz"
-        sha256 "fb86ecff1133a20316b064703c4d652ad71804ff63c438becefaf9ad546a8bfb"
+        url "https://github.com/lucasloureiror/AegisPass/releases/download/v3.0.0/AegisPass_Linux_x86_64.tar.gz"
+        sha256 "75a253f731588ddf6185d435a7eea37149f57e687348ba758e6731b0bfcba11a"
 
         def install
           bin.install "aegis"
@@ -39,8 +39,8 @@ class Aegis < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/lucasloureiror/AegisPass/releases/download/v2.1.0/AegisPass_Linux_arm64.tar.gz"
-        sha256 "d0191659ba637e1012d8e05ec1b278fa104e2219f9dc5d2e507274abcc1b879b"
+        url "https://github.com/lucasloureiror/AegisPass/releases/download/v3.0.0/AegisPass_Linux_arm64.tar.gz"
+        sha256 "ea82eafd3bcbf1cbfa9f8d3fc6cb2e3f1ff88c1226125a9e50be871bd3454d90"
 
         def install
           bin.install "aegis"
